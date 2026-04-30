@@ -18,7 +18,7 @@ This lab demonstrates the practical application of **Zero Trust** principles usi
 
 ## 🧪 Testing & Validation
 1.  **Report-Only Mode:** Initially deployed the policy in [Report-only](https://entra.microsoft.com/#view/Microsoft_AAD_ConditionalAccess/PolicyBlade/policyId/8a73a09f-63b8-4f72-bac2-2d5be03f4465) state to monitor the impact on guests without blocking their work.
-2.  **Log Analysis:** I reviewed the Sign-in logs to verify that the policy would have triggered correctly for guest accounts.
+2.  **Log Analysis:** I reviewed the Policy Impact to verify that the policy would have triggered correctly for guest accounts.
 
 ![Sign-in Log Verification](Screenshot%202026-04-29%20190101.png)
 *Figure 3: Entra ID logs confirming the policy successfully identifies and challenges guest login attempts.*
