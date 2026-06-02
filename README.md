@@ -1,11 +1,11 @@
-# -entra-conditional-access-lab
+# -entra-conditional-access-project
 implementation of a Zero Trust Identity framework using Microsoft Entra ID. This lab demonstrates the configuration of Conditional Access Policies (CAP) to enforce Multi-Factor Authentication (MFA) for guest users and secure organizational resources.
 # Entra ID: Zero Trust Guest Access Implementation
 
 ## 🛡️ Project Overview
 This lab demonstrates the practical application of **Zero Trust** principles using **Microsoft Entra ID**. The goal was to secure organizational resources by ensuring that any external guest user attempting to access company applications must satisfy a specific security challenge—**Multi-Factor Authentication (MFA)**.
 
-## 📖 The Story (Scenario)
+## 📖 The Story 
 **The Problem:** Our organization frequently collaborates with external vendors and guest contractors. Previously, these guests could access shared resources using only a username and password. This created a significant security gap; if a guest's credentials were stolen, an attacker could easily pivot into our internal environment.
 
 **The Solution:** I designed and deployed a Conditional Access Policy (CAP) named `CA-Guest-All-APPS-Req-MFA`. This policy acts as a gatekeeper: even if a guest has the correct password, they are blocked from all applications unless they provide a second form of verification.
